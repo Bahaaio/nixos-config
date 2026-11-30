@@ -8,10 +8,10 @@
     gopls
 
     # web
-    vtsls
     oxfmt
     oxlint
     prettier
+    typescript
     tailwindcss-language-server
     vscode-langservers-extracted # jsonls, cssls, htmlls
 
