@@ -1,11 +1,12 @@
 {
   imports = [
+    ./dev
+    ./neovim.nix
     ./core.nix
-    ./dev.nix
     ./util.nix
     ./tui.nix
     ./yazi.nix
-    ./neovim.nix
-    ./lsp.nix
+    ./apps.nix
+    ./media.nix
   ];
 }

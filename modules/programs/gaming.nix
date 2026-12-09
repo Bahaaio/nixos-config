@@ -19,9 +19,5 @@
   environment.systemPackages = with pkgs; [
     mangohud
     prismlauncher
-
-    # proton-ge
-    # lutris
-    # protonup-qt
   ];
 }

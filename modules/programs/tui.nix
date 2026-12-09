@@ -6,9 +6,6 @@
     gdu
     btop
     bluetui
-    lazygit
-    lazydocker
-    opencode
 
     nitch
     tty-clock
