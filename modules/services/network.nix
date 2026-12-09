@@ -1,8 +1,6 @@
 {
   networking = {
-    networkmanager = {
-      enable = true;
-    };
+    networkmanager.enable = true;
 
     # cloudflare dns
     nameservers = [
