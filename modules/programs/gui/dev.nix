@@ -2,8 +2,8 @@
 
 {
   environment.systemPackages = with pkgs; [
+    zed-editor
     intellij-idea
-    # postman
-    # dbeaver-bin
+    opencode-desktop
   ];
 }
