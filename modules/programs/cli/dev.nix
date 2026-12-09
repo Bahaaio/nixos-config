@@ -1,9 +1,13 @@
 { pkgs, ... }:
 
 {
+  programs.java = {
+    enable = true;
+    package = pkgs.jdk25;
+  };
+
   environment.systemPackages = with pkgs; [
     gcc
-    jdk25
     maven
     go
     gotools
