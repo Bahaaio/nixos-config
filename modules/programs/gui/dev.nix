@@ -2,7 +2,7 @@
 
 {
   environment.systemPackages = with pkgs; [
-    jetbrains.idea
+    intellij-idea
     # postman
     # dbeaver-bin
   ];
