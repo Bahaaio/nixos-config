@@ -11,7 +11,7 @@
   };
 
   environment.systemPackages = with pkgs; [
-    # terminals
+    # terminal emulators
     wezterm
     kitty
 
