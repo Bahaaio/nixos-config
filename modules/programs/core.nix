@@ -3,11 +3,11 @@
 {
   environment.systemPackages = with pkgs; [
     git
+    gh
     delta
     wget
     curl
     vim
-    tree
     ripgrep
     fd
     bat

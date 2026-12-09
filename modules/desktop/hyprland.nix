@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
   programs.hyprland = {
@@ -25,6 +25,7 @@
     # wayland stuff
     waybar
     wttrbar
+    inputs.go-pray.packages.${pkgs.stdenv.hostPlatform.system}.default # waybar prayer times
     wlogout
     wl-clipboard
     swayosd
@@ -35,10 +36,12 @@
     dunst
     walker
     elephant
+    brightnessctl
 
     # screenshots
     grim
     slurp
     satty
+    tesseract
   ];
 }

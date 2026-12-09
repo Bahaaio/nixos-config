@@ -14,5 +14,6 @@
     loupe
     celluloid
     parabolic
+    playerctl
   ];
 }

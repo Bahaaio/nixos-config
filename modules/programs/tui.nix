@@ -6,11 +6,7 @@
     gdu
     btop
     bluetui
-
-    nitch
     tty-clock
-    fastfetch
-    dwt1-shell-color-scripts # colorscript -l
   ];
 
   # allow btop to use perf counters without root privileges
