@@ -17,7 +17,6 @@
     udisks2.enable = true; # disk and USB drive management
     gvfs.enable = true; # trash, network sharing, and MTP support
     gnome.gnome-keyring.enable = true; # keyring for storing secrets
-    vnstat.enable = true; # network usage statistics
   };
 
   programs.gnupg.agent = {
