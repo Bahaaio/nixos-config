@@ -6,14 +6,14 @@
 
     nautilus-open-any-terminal = {
       enable = true;
-      terminal = "wezterm";
+      terminal = "kitty";
     };
   };
 
   environment.systemPackages = with pkgs; [
     # terminal emulators
-    wezterm
     kitty
+    wezterm
 
     # gnome
     nautilus
