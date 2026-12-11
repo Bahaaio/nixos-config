@@ -17,6 +17,7 @@
     udisks2.enable = true; # disk and USB drive management
     gvfs.enable = true; # trash, network sharing, and MTP support
     gnome.gnome-keyring.enable = true; # keyring for storing secrets
+    safeeyes.enable = true; # break reminder for eye strain prevention
   };
 
   programs.gnupg.agent = {
