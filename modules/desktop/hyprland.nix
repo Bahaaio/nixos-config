@@ -27,6 +27,7 @@
     wttrbar
     inputs.go-pray.packages.${pkgs.stdenv.hostPlatform.system}.default # waybar prayer times
     wlogout
+    wtype
     wl-clipboard
     swayosd
     qt6.qtwayland
@@ -36,6 +37,7 @@
     dunst
     walker
     elephant
+    libnotify
     brightnessctl
 
     # screenshots
