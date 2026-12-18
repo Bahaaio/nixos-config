@@ -20,7 +20,6 @@
     hyprlock
     hyprpaper
     hyprsunset
-    hyprpicker
 
     # wayland stuff
     waybar
@@ -29,21 +28,19 @@
     wlogout
     wtype
     wl-clipboard
-    swayosd
     qt6.qtwayland
 
     # utils
     copyq
     dunst
+    swayosd
     walker
     elephant
     libnotify
     brightnessctl
 
     # screenshots
-    grim
-    slurp
-    satty
+    waytator
     tesseract
   ];
 }
