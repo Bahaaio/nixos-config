@@ -32,6 +32,7 @@
 
     # misc
     ticktick
+    anomaly-hex
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 }
