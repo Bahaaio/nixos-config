@@ -16,6 +16,9 @@
       "systemd.show_status=auto"
     ];
 
+    # clean up /tmp on boot
+    tmp.cleanOnBoot = true;
+
     # disable fnlock
     extraModprobeConfig = "options asus_wmi fnlock_default=N";
   };
