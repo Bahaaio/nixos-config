@@ -9,7 +9,6 @@
     ./polkit-agent.nix
   ];
 
-  programs.dconf.enable = true;
   security.polkit.enable = true;
 
   services = {
