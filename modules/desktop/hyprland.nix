@@ -43,4 +43,7 @@
     waytator
     tesseract
   ];
+
+  # allow hyprlock to authenticate via PAM
+  security.pam.services.hyprlock = { };
 }
