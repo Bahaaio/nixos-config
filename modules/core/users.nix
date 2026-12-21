@@ -6,7 +6,6 @@
       "networkmanager"
       "wheel"
       "libvirtd"
-      "micled" # allow controlling mic-mute LED
     ];
   };
 }
