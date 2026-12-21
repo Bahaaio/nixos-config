@@ -45,5 +45,8 @@
   ];
 
   # allow hyprlock to authenticate via PAM
-  security.pam.services.hyprlock = { };
+  security.pam.services.hyprlock = {
+    # allow hyprlock to unlock gnome-keyring
+    enableGnomeKeyring = true;
+  };
 }
