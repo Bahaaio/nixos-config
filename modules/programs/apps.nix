@@ -10,6 +10,9 @@
     };
   };
 
+  # break reminder for eye strain prevention
+  services.safeeyes.enable = true;
+
   environment.systemPackages = with pkgs; [
     # terminal emulators
     kitty
