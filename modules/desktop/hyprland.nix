@@ -20,6 +20,7 @@
     hyprlock
     hyprpaper
     hyprsunset
+    hyprland-preview-share-picker
 
     # wayland stuff
     waybar
