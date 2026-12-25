@@ -7,6 +7,7 @@
     ./audio.nix
     ./network.nix
     ./polkit-agent.nix
+    ./gnome-rfkill.nix
   ];
 
   security.polkit.enable = true;
