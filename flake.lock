@@ -22,11 +22,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "lastModified": 1798133650,
+        "narHash": "sha256-ejmD5mC0S2N2E7mJDaY4AW9CZSJ1CThjysHPc/swVrg=",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1151249.cdaea047fcab/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -69,11 +69,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797760463,
-        "narHash": "sha256-dDX4mRKsYwIldMPyoUOK7l69Sb0LM5uOwpER1YdPZ8A=",
+        "lastModified": 1798110574,
+        "narHash": "sha256-R7wxfPpEVYhSjWjx75X/SZRQ/PT4WSd3/eDmKQtR3jo=",
         "owner": "youwen5",
         "repo": "zen-browser-flake",
-        "rev": "6a7cc4f49d4c1be7d7ea3d6d0040a625d588fbb8",
+        "rev": "19962316b34b89461886609ae3bafcfaa2d896c7",
         "type": "github"
       },
       "original": {
